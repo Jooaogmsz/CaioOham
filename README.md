@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou Caio Oham Campos Pinho
+# 👋 Olá! Eu sou Joao Gomes
 
 🌱 Estudante de Análise e Desenvolvimento de Sistemas | 💻 Apaixonado por tecnologia e inovação
 
